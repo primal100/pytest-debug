@@ -1,0 +1,15 @@
+[project]
+name = "pytest-assertlog"
+version = "0.1.0"
+description = "Log left/right sides of failed comparison asserts to CSV"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{name="You"}]
+license = {text="MIT"}
+
+[project.entry-points.pytest11]
+assertlog = "pytest_assertlog"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
